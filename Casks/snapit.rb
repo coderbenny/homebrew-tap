@@ -1,6 +1,6 @@
 cask "snapit" do
   version "1.0.0"
-  sha256 "557d7d9d000c9005c8ccae714f931279c2645e630ad91e50c93a511a214f4aa5"
+  sha256 "d1383794ddc792def6ab580c37c8602633589c0f43a38b20d4d2e5bc4b77f2fd"
 
   url "https://github.com/coderbenny/snap_PC/releases/download/v#{version}/Snapit-#{version}.dmg"
   name "Snapit"
